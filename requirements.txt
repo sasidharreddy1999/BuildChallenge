@@ -1,0 +1,4 @@
+# Production dependencies: none (stdlib only)
+
+# Testing dependencies
+pytest>=7.0.0

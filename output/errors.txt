@@ -1,0 +1,46 @@
+Error Log - Run: 2026-02-12 03:12:02 - Input: orders.txt
+
+Total errors: 14
+
+Line 27: BAD_RECORD_MISSING_FIELDS|only|three
+  Error: Expected 6 fields, found 3
+
+Line 28: ORD018|Alice Johnson|Tablet|-1|499.99|2024-04-02
+  Error: Quantity '-1' is not a valid number
+
+Line 29: ORD019|Bob Martinez|Stapler|0|15.99|2024-04-03
+  Error: Quantity must be positive, got 0
+
+Line 30: ORD020|Carol Chen|Paper|5|abc|2024-04-04
+  Error: UnitPrice 'abc' is not a valid number
+
+Line 31: ORD021|Diana Patel|Binder|1|$12.99|2024-04-05
+  Error: UnitPrice '$12.99' is not a valid number
+
+Line 32: ORD022|Edward Kim|Pen Set|1|9.99|2024-13-01
+  Error: OrderDate '2024-13-01' is not a valid calendar date: month must be in 1..12
+
+Line 33: ORD023|Fiona Garcia|Notebook|2|7,99|2024-04-07
+  Error: UnitPrice '7,99' is not a valid number
+
+Line 34: ORD024|Alice Johnson|Charger|1|29.99|2024-02-30
+  Error: OrderDate '2024-02-30' is not a valid calendar date: day is out of range for month
+
+Line 35: ORD025|Bob Martinez|Ruler|1|5.99|2024-04-09T10:30:00
+  Error: OrderDate '2024-04-09T10:30:00' does not match YYYY-MM-DD format
+
+Line 36: ORD026|Carol Chen|Tape|1e2|3.99|2024-04-10
+  Error: Quantity '1e2' is not a valid number
+
+Line 37: ORD027||Scissors|1|8.99|2024-04-11
+  Error: Empty CustomerName field
+
+Line 38: ORD004|Carol Chen|Network Cable|5|12.50|2024-03-18
+  Error: Duplicate product 'Network Cable' for OrderID 'ORD004'
+
+Line 39: ORD004|Wrong Person|Patch Panel|1|89.99|2024-03-18
+  Error: CustomerName 'Wrong Person' conflicts with existing 'Carol Chen' for OrderID 'ORD004'
+
+Line 40: ORD004|Carol Chen|Fiber Optic Cable|1|45.00|2024-04-15
+  Error: OrderDate '2024-04-15' conflicts with existing '2024-03-18' for OrderID 'ORD004'
+

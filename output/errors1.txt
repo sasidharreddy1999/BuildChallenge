@@ -1,0 +1,28 @@
+Error Log - Run: 2026-02-12 03:14:24 - Input: orders1.txt
+
+Total errors: 8
+
+Line 1002: # Malformed / edge-case records below
+  Error: Expected 6 fields, found 1
+
+Line 1003: BAD001|NoPrice|Laptop|2||2024-03-15
+  Error: Empty UnitPrice field
+
+Line 1004: BAD002|BadQty|Mouse|-3|29.99|2024-04-10
+  Error: Quantity '-3' is not a valid number
+
+Line 1005: BAD003|BadDate|Tablet|1|399.99|2024-13-40
+  Error: OrderDate '2024-13-40' is not a valid calendar date: month must be in 1..12
+
+Line 1006: BAD004|MissingFields|Phone|1|699.99
+  Error: Expected 6 fields, found 5
+
+Line 1007: BAD005|NonNumericPrice|Monitor|2|abc|2024-05-01
+  Error: UnitPrice 'abc' is not a valid number
+
+Line 1008: BAD006|||1|9.99|2024-06-01
+  Error: Empty CustomerName field
+
+Line 1009: BAD007|ExtraDelims|Keyboard|1|49.99|2024-07-01|EXTRA
+  Error: Expected 6 fields, found 7
+

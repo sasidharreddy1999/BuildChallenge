@@ -1,0 +1,40 @@
+ORD001|Alice Johnson|Laptop|1|799.99|2024-03-15
+ORD001|Alice Johnson|Laptop Bag|1|49.99|2024-03-15
+ORD001|Alice Johnson|USB Mouse|2|24.99|2024-03-15
+ORD002|Bob Martinez|Office Chair|1|459.99|2024-03-16
+ORD003|Bob Martinez|Desk Lamp|3|33.33|2024-03-17
+ORD004|Carol Chen|Server Rack|1|1299.00|2024-03-18
+ORD004|Carol Chen|Network Cable|10|12.50|2024-03-18
+ORD004|Carol Chen|Cable Ties|1|0|2024-03-18
+ORD005|Diana Patel|Keyboard|1|250.00|2024-03-19
+ORD005|Diana Patel|Monitor Stand|1|250.00|2024-03-19
+ORD006|Edward Kim|Webcam|1|89.99|2024-03-20
+ORD007|Alice Johnson|Printer Paper|2.5|40.00|2024-03-21
+ORD008|Bob Martinez|Whiteboard|1|199.99|2024-03-22
+ORD008|Bob Martinez|Markers Set|4|12.50|2024-03-22
+ORD009|Carol Chen|Backup Drive|2|175.00|2024-03-23
+ORD010|Diana Patel|Headphones|1|349.99|2024-03-24
+ORD011|Edward Kim|Monitor|1|599.99|2024-03-25
+ORD011|Edward Kim|Monitor Arm|1|79.99|2024-03-25
+ORD012|Alice Johnson|Docking Station|1|189.99|2024-03-26
+ORD013|Fiona Garcia|Standing Desk|1|549.99|2024-03-27
+ORD013|Fiona Garcia|Anti-Fatigue Mat|1|39.99|2024-03-27
+ORD014|Fiona Garcia|Desk Organizer|2|24.99|2024-03-28
+ORD015|Bob Martinez|Ergonomic Mouse|1|69.99|2024-03-29
+ORD016|Carol Chen|UPS Battery|1|399.99|2024-03-30
+
+ORD017|Edward Kim|Speakers|1|149.99|2024-04-01
+BAD_RECORD_MISSING_FIELDS|only|three
+ORD018|Alice Johnson|Tablet|-1|499.99|2024-04-02
+ORD019|Bob Martinez|Stapler|0|15.99|2024-04-03
+ORD020|Carol Chen|Paper|5|abc|2024-04-04
+ORD021|Diana Patel|Binder|1|$12.99|2024-04-05
+ORD022|Edward Kim|Pen Set|1|9.99|2024-13-01
+ORD023|Fiona Garcia|Notebook|2|7,99|2024-04-07
+ORD024|Alice Johnson|Charger|1|29.99|2024-02-30
+ORD025|Bob Martinez|Ruler|1|5.99|2024-04-09T10:30:00
+ORD026|Carol Chen|Tape|1e2|3.99|2024-04-10
+ORD027||Scissors|1|8.99|2024-04-11
+ORD004|Carol Chen|Network Cable|5|12.50|2024-03-18
+ORD004|Wrong Person|Patch Panel|1|89.99|2024-03-18
+ORD004|Carol Chen|Fiber Optic Cable|1|45.00|2024-04-15
